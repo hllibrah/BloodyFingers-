@@ -1,5 +1,7 @@
 # Bloody Fingers // Kaset #049
 
+**[Tarayıcıda Oyna (itch.io)](https://hllibrah.itch.io/bloody-fingers)**
+
 Three.js, TypeScript ve WebGL ile yapay zekâ araçları desteğiyle geliştirilmiş, **8 farklı 3D mini oyun** içeren masaüstü gerilim web oyunu.
 
 > **Not:** Bu proje yapay zekâ (AI) araçları desteğiyle geliştirilmiştir.
